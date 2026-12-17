@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio showcasing projects, interests, leadership, and learning.">
+  <title>Ansh Gupta</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">Ansh <br><span>Gupta</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">about</a>
+      <a href="#projects">projects</a>
+      <a href="#activities">activities</a>
+      <a href="#skills">skills</a>
+      <a href="#contact" class="nav-contact">contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> student • curious mind • always building</p>
+        <h1>Hi, I'm <span class="highlight">Ansh Gupta</span><span class="period">.</span></h1>
+        <p class="hero-text">I'm a high school student interested in healthcare, neuroscience, technology, and engineering. I enjoy learning new things, building projects, and finding ways to turn ideas into something real.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">See what I'm working on <span>↓</span></a>
+          <a class="text-link" href="#about">A little about me ↗</a>
+        </div>
+        <p class="small-note">currently learning, experimenting, and improving one project at a time.</p>
+      </div>
+      <div class="hero-art" aria-label="Decorative illustration of a desk with a laptop and notes">
+        <div class="art-window">
+          <div class="window-top"><i></i><i></i><i></i><span>ideas.txt</span></div>
+          <div class="code-lines">
+            <p><b>01</b> <span class="code-purple">const</span> interests = [</p>
+            <p class="indent"><span class="code-green">"neuroscience"</span>,</p>
+            <p class="indent"><span class="code-green">"robotics"</span>,</p>
+            <p class="indent"><span class="code-green">"healthcare + AI"</span></p>
+            <p>];</p>
+            <p class="code-comment">// always curious :)</p>
+            <div class="cursor"></div>
+          </div>
+        </div>
+        <div class="sticker sticker-star">✳</div>
+        <div class="sticker sticker-note">make<br>something<br>cool!</div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+      <a class="scroll-hint" href="#about">scroll to explore <span>↓</span></a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / the person behind the projects</p>
+        <h2>A bit about <span>me.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-main">
+          <p class="lead">My name is Ansh Gupta, and I am in 9th Grade. I am someone who enjoys asking questions, learning how things work, and taking on challenges that help me grow.</p>
+          <p>My interests are spread across a few areas that connect in interesting ways. I'm drawn to healthcare and neuroscience because the brain and human body are incredibly complex. I'm also interested in how artificial intelligence and technology could help solve real problems in healthcare.</p>
+          <p>Outside of that, I enjoy engineering and robotics, especially the process of designing, testing, and improving something until it works better. This site is where I can share what I'm learning and the projects I'm proud of.</p>
+        </div>
+        <aside class="quick-facts">
+          <h3>right now<span> ✳</span></h3>
+          <div class="fact"><span class="fact-icon">🧠</span><div><b>Exploring</b><small>Neuroscience & healthcare</small></div></div>
+          <div class="fact"><span class="fact-icon">🤖</span><div><b>Building</b><small>VEX robotics & engineering</small></div></div>
+          <div class="fact"><span class="fact-icon">📚</span><div><b>Learning</b><small>Math, biology & technology</small></div></div>
+          <div class="fact"><span class="fact-icon">🌱</span><div><b>Working on</b><small>Growing as a student and leader</small></div></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">02 / things i've worked on</p>
+        <h2>Projects & <span>ideas.</span></h2>
+        <p class="section-intro">A few areas I'm exploring. I'll keep adding projects as I build, research, and learn.</p>
+      </div>
+      <div class="project-grid">
+        <!-- <article class="project-card project-featured">
+          <div class="project-top"><span class="project-number">01</span><span class="tag">research • neuroscience</span></div>
+          <div class="project-visual brain-visual"><span>◉</span><small>brain / behavior / technology</small><div class="brain-line"></div></div>
+          <h3>Digital consumption & the brain</h3>
+          <p>A literature-based research project (possibly looking for a mentor) exploring the psychological and neurobiological mechanisms that may contribute to compulsive digital content consumption.</p>
+          <div class="project-bottom"><span>Research in progress</span><span>↗</span></div>
+        </article> -->
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">02</span><span class="tag">engineering • robotics</span></div>
+          <div class="project-visual robot-visual"><span>VEX</span><small>design / build / test / repeat</small></div>
+          <h3>VEX V5 robotics</h3>
+          <p>Designing and improving a competitive robot while learning about mechanisms, drivetrain performance, autonomous routines, and teamwork. Our website is <a id = "orbital" href="https://anshgupta-repos.github.io/orbital-site/">For Team 7046U Orbital</a></p>
+          <div class="project-bottom"><span>Team project</span><span>↗</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">03</span><span class="tag">learning • computing • healthcare</span></div>
+          <div class="project-visual data-visual"><span>{ }</span><small>data × code × real-world problems</small></div>
+          <h3>AI & healthcare exploration</h3>
+          <p>Learning about ways artificial intelligence, data, and computational tools could support healthcare and scientific research.</p>
+          <div class="project-bottom"><span>Exploration</span><span>↗</span></div>
+        </article>
+      </div>
+      <p class="honesty-note">Note: Project descriptions are summaries of my interests and ongoing work. I'll add reports, photos, and results as they're ready to share.</p>
+    </section>
+
+    <section class="section activities-section" id="activities">
+      <div class="section-heading">
+        <p class="eyebrow">03 / learning with other people</p>
+        <h2>Activities & <span>leadership.</span></h2>
+      </div>
+      <div class="activity-list">
+        <article class="activity-row"><div class="activity-icon">✚</div><div><h3>HOSA</h3><p>Exploring healthcare-related topics, developing knowledge, and working with teammates through health science activities and events.</p></div><span class="activity-label">health science</span></article>
+        <article class="activity-row"><div class="activity-icon">↗</div><div><h3>FBLA</h3><p>Building communication, collaboration, and business-related skills through student activities and competition preparation.</p></div><span class="activity-label">leadership</span></article>
+                <article class="activity-row"><div class="activity-icon">↗</div><div><h3>Science Bowl</h3><p>Participating in academic competitions to apply scientific knowledge and problem solving skills.</p></div><span class="activity-label">problem solving</span></article>
+        <article class="activity-row"><div class="activity-icon">⚙</div><div><h3>Robotics</h3><p>Working with a team to solve engineering challenges, test ideas, and make a robot perform better.</p></div><span class="activity-label">engineering</span></article>
+        <article class="activity-row"><div class="activity-icon">✎</div><div><h3>Tutoring</h3><p>Helping students build confidence and understanding in subjects like math, biology, and robotics.</p></div><span class="activity-label">teaching</span></article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">04 / tools in my toolbox</p>
+        <h2>Skills I'm <span>building.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group"><h3>STEM & academics</h3><div class="pills"><span>Algebra</span><span>Geometry</span><span>Biology</span><span>Research</span><span>Problem solving</span></div></div>
+        <div class="skill-group"><h3>Engineering & technology</h3><div class="pills"><span>VEX V5</span><span>Robot design</span><span>Computational thinking</span><span>AI exploration</span></div></div>
+        <div class="skill-group"><h3>People skills</h3><div class="pills"><span>Teamwork</span><span>Communication</span><span>Peer support</span><span>Organization</span><span>Leadership</span></div></div>
+      </div>
+      <p class="skills-footnote">I'm still learning, so this list will change as I gain experience.</p>
+    </section>
+
+    <section class="section goals-section">
+      <div class="goal-card">
+        <p class="eyebrow">05 / looking ahead</p>
+        <h2>Curious about what's <span>possible.</span></h2>
+        <p>I'm excited to keep exploring the connections between science, technology, and helping people. My goal is to keep challenging myself, learn from others, and contribute to projects that make a positive difference.</p>
+        <span class="goal-doodle">keep going →</span>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">06 / say hello</p>
+        <h2>Let's <span>connect.</span></h2>
+        <p class="section-intro">Interested in a project, collaboration, or just talking about STEM? Feel free to reach out.</p>
+      </div>
+      <div class="contact-panel">
+        <div><span class="contact-label">EMAIL</span><p class="contact-email">anshguptaschool1@gmail.com</p></div>
+        <a class="button primary" href="mailto:anshguptaschool1@gmail.com">Send me an email ↗</a>
+      </div>
+      <p class="privacy-note">Before publishing, use a professional email and avoid posting personal details like your home address, phone number, or daily schedule.</p>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home">Ansh <br><span>Gupta</span></a><p>made with curiosity & a little bit of code ✳</p><a href="#home" class="back-top">back to top ↑</a></footer>
+</body>
+</html>
